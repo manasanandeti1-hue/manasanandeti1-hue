@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm MANASA NANDETI
 
-<!--
-**manasanandeti1-hue/manasanandeti1-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### A passionate Full Stack Developer from India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🔭 I'm currently working on **Quiz Application**
+- 🌱 I'm currently learning **Python, Java**
+- 👯 I'm looking to collaborate on **Ecommerce**
+- 🤝 I'm looking for help with **Bank Application**
+- 💬 Ask me about **HTML, CSS, JavaScript**
+- 📫 Reach me at **manasanandeti1@gmail.com**
+- ⚡ Fun fact: **I think I am crazy!**
+
+### 🤝 Connect With Me
+
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/manasa-nandeti-1baaa8434/)
+
+### 🛠️ Languages and Tools
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Java
+- Django
+- MySQL
+- Bootstrap
+
+---
